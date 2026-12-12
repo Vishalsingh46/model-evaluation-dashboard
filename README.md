@@ -100,6 +100,3 @@ model_evaluation_dashboard/
 | Model preference analysis | Model selection analysis section |
 | Clean and readable implementation | Functions, descriptive names, comments and requirements |
 
-## Author
-
-Add your name, course, department, institution and submission date here before submitting.
